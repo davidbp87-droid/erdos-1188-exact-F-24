@@ -1,0 +1,5 @@
+python DLX recount F(12)=24
+python DLX recount F(24)=216
+all 216 systems in data/systems24.txt valid, minimal, distinct
+negative controls rejected as required
+ALL CHECKS PASS

@@ -1,0 +1,216 @@
+SYS 0mod2 1mod3 3mod4 5mod6 1mod8 21mod24
+SYS 0mod2 1mod3 3mod4 5mod6 9mod12
+SYS 0mod2 1mod3 3mod4 5mod6 9mod24 5mod8
+SYS 0mod2 1mod3 3mod4 5mod8 3mod6 17mod24
+SYS 0mod2 1mod3 3mod4 5mod8 9mod12 17mod24
+SYS 0mod2 1mod3 3mod4 5mod8 9mod24 5mod12
+SYS 0mod2 1mod3 3mod4 5mod12 3mod6
+SYS 0mod2 1mod3 3mod4 5mod12 1mod8 21mod24
+SYS 0mod2 1mod3 3mod4 5mod24 3mod6 1mod8
+SYS 0mod2 1mod3 3mod4 5mod24 1mod8 9mod12
+SYS 0mod2 1mod3 3mod6 1mod4 3mod8 23mod24
+SYS 0mod2 1mod3 3mod6 1mod4 11mod12
+SYS 0mod2 1mod3 3mod6 1mod4 11mod24 7mod8
+SYS 0mod2 1mod3 3mod6 5mod8 11mod12 17mod24
+SYS 0mod2 1mod3 3mod6 5mod12 3mod8 23mod24
+SYS 0mod2 1mod3 3mod6 5mod12 11mod24 7mod8
+SYS 0mod2 1mod3 3mod6 5mod24 11mod12 1mod8
+SYS 0mod2 1mod3 3mod8 1mod4 3mod12 23mod24
+SYS 0mod2 1mod3 3mod8 1mod4 15mod24 5mod6
+SYS 0mod2 1mod3 3mod8 1mod4 15mod24 11mod12
+SYS 0mod2 1mod3 3mod8 5mod6 9mod12 15mod24
+SYS 0mod2 1mod3 3mod12 1mod4 5mod6
+SYS 0mod2 1mod3 3mod12 1mod4 11mod24 7mod8
+SYS 0mod2 1mod3 3mod12 5mod6 1mod8 21mod24
+SYS 0mod2 1mod3 3mod12 5mod6 9mod24 5mod8
+SYS 0mod2 1mod3 3mod24 1mod4 5mod6 7mod8
+SYS 0mod2 1mod3 3mod24 1mod4 11mod12 7mod8
+SYS 0mod2 1mod3 3mod24 5mod6 9mod12 7mod8
+SYS 0mod2 1mod4 0mod3 1mod6 3mod8 23mod24
+SYS 0mod2 1mod4 0mod3 1mod6 11mod12
+SYS 0mod2 1mod4 0mod3 1mod6 11mod24 7mod8
+SYS 0mod2 1mod4 0mod3 7mod8 5mod6 19mod24
+SYS 0mod2 1mod4 0mod3 7mod8 11mod12 19mod24
+SYS 0mod2 1mod4 0mod3 7mod8 11mod24 7mod12
+SYS 0mod2 1mod4 0mod3 7mod12 5mod6
+SYS 0mod2 1mod4 0mod3 7mod12 3mod8 23mod24
+SYS 0mod2 1mod4 0mod3 7mod24 5mod6 3mod8
+SYS 0mod2 1mod4 0mod3 7mod24 3mod8 11mod12
+SYS 0mod2 1mod4 3mod6 7mod8 2mod3 19mod24
+SYS 0mod2 1mod4 3mod6 7mod8 11mod12 19mod24
+SYS 0mod2 1mod4 3mod6 7mod8 11mod24 7mod12
+SYS 0mod2 1mod4 3mod6 7mod12 2mod3
+SYS 0mod2 1mod4 3mod6 7mod12 3mod8 23mod24
+SYS 0mod2 1mod4 3mod6 7mod24 2mod3 3mod8
+SYS 0mod2 1mod4 3mod6 7mod24 3mod8 11mod12
+SYS 0mod2 1mod4 3mod8 1mod6 3mod12 23mod24
+SYS 0mod2 1mod4 3mod8 1mod6 15mod24 2mod3
+SYS 0mod2 1mod4 3mod8 1mod6 15mod24 11mod12
+SYS 0mod2 1mod4 3mod8 7mod12 15mod24 2mod3
+SYS 0mod2 1mod4 3mod8 7mod12 15mod24 5mod6
+SYS 0mod2 1mod4 3mod8 7mod24 3mod12 2mod3
+SYS 0mod2 1mod4 3mod8 7mod24 3mod12 5mod6
+SYS 0mod2 1mod4 3mod12 1mod6 2mod3
+SYS 0mod2 1mod4 3mod12 1mod6 11mod24 7mod8
+SYS 0mod2 1mod4 3mod12 7mod8 2mod3 19mod24
+SYS 0mod2 1mod4 3mod12 7mod8 5mod6 19mod24
+SYS 0mod2 1mod4 3mod24 1mod6 2mod3 7mod8
+SYS 0mod2 1mod4 3mod24 1mod6 11mod12 7mod8
+SYS 0mod2 1mod4 3mod24 7mod8 2mod3 7mod12
+SYS 0mod2 1mod4 3mod24 7mod8 5mod6 7mod12
+SYS 0mod2 1mod6 0mod3 5mod8 3mod4 17mod24
+SYS 0mod2 1mod6 0mod3 5mod8 11mod12 17mod24
+SYS 0mod2 1mod6 0mod3 5mod12 3mod4
+SYS 0mod2 1mod6 0mod3 5mod12 3mod8 23mod24
+SYS 0mod2 1mod6 0mod3 5mod12 11mod24 7mod8
+SYS 0mod2 1mod6 0mod3 5mod24 3mod4 1mod8
+SYS 0mod2 1mod6 0mod3 5mod24 11mod12 1mod8
+SYS 0mod2 1mod6 3mod4 2mod3 1mod8 21mod24
+SYS 0mod2 1mod6 3mod4 2mod3 9mod12
+SYS 0mod2 1mod6 3mod4 2mod3 9mod24 5mod8
+SYS 0mod2 1mod6 3mod4 5mod8 9mod12 17mod24
+SYS 0mod2 1mod6 3mod4 5mod8 9mod24 5mod12
+SYS 0mod2 1mod6 3mod4 5mod12 1mod8 21mod24
+SYS 0mod2 1mod6 3mod4 5mod24 1mod8 9mod12
+SYS 0mod2 1mod6 3mod8 2mod3 9mod12 15mod24
+SYS 0mod2 1mod6 3mod12 2mod3 1mod8 21mod24
+SYS 0mod2 1mod6 3mod12 2mod3 9mod24 5mod8
+SYS 0mod2 1mod6 3mod24 2mod3 9mod12 7mod8
+SYS 0mod2 1mod8 0mod3 5mod6 3mod4 13mod24
+SYS 0mod2 1mod8 0mod3 5mod6 7mod12 13mod24
+SYS 0mod2 1mod8 0mod3 5mod12 3mod4 13mod24
+SYS 0mod2 1mod8 0mod3 5mod24 3mod4 1mod12
+SYS 0mod2 1mod8 3mod4 2mod3 1mod12 21mod24
+SYS 0mod2 1mod8 3mod4 2mod3 13mod24 3mod6
+SYS 0mod2 1mod8 3mod4 2mod3 13mod24 9mod12
+SYS 0mod2 1mod8 3mod4 5mod6 1mod12 21mod24
+SYS 0mod2 1mod8 3mod4 5mod6 13mod24 9mod12
+SYS 0mod2 1mod8 3mod4 5mod12 13mod24 3mod6
+SYS 0mod2 1mod8 3mod4 5mod24 1mod12 3mod6
+SYS 0mod2 1mod8 3mod6 2mod3 7mod12 13mod24
+SYS 0mod2 1mod12 0mod3 5mod6 3mod4
+SYS 0mod2 1mod12 0mod3 5mod6 7mod8 19mod24
+SYS 0mod2 1mod12 0mod3 5mod6 7mod24 3mod8
+SYS 0mod2 1mod12 0mod3 5mod8 3mod4 17mod24
+SYS 0mod2 1mod12 3mod4 2mod3 3mod6
+SYS 0mod2 1mod12 3mod4 2mod3 9mod24 5mod8
+SYS 0mod2 1mod12 3mod4 5mod6 9mod24 5mod8
+SYS 0mod2 1mod12 3mod4 5mod8 3mod6 17mod24
+SYS 0mod2 1mod12 3mod6 2mod3 7mod8 19mod24
+SYS 0mod2 1mod12 3mod6 2mod3 7mod24 3mod8
+SYS 0mod2 1mod24 0mod3 5mod6 3mod4 5mod8
+SYS 0mod2 1mod24 0mod3 5mod6 7mod12 5mod8
+SYS 0mod2 1mod24 0mod3 5mod8 3mod4 5mod12
+SYS 0mod2 1mod24 3mod4 2mod3 3mod6 5mod8
+SYS 0mod2 1mod24 3mod4 2mod3 9mod12 5mod8
+SYS 0mod2 1mod24 3mod4 5mod6 9mod12 5mod8
+SYS 0mod2 1mod24 3mod4 5mod8 3mod6 5mod12
+SYS 0mod2 1mod24 3mod6 2mod3 7mod12 5mod8
+SYS 0mod3 1mod2 2mod4 4mod6 0mod8 20mod24
+SYS 0mod3 1mod2 2mod4 4mod6 8mod12
+SYS 0mod3 1mod2 2mod4 4mod6 8mod24 4mod8
+SYS 0mod3 1mod2 2mod4 4mod8 2mod6 16mod24
+SYS 0mod3 1mod2 2mod4 4mod8 8mod12 16mod24
+SYS 0mod3 1mod2 2mod4 4mod8 8mod24 4mod12
+SYS 0mod3 1mod2 2mod4 4mod12 2mod6
+SYS 0mod3 1mod2 2mod4 4mod12 0mod8 20mod24
+SYS 0mod3 1mod2 2mod4 4mod24 2mod6 0mod8
+SYS 0mod3 1mod2 2mod4 4mod24 0mod8 8mod12
+SYS 0mod3 1mod2 2mod6 0mod4 2mod8 22mod24
+SYS 0mod3 1mod2 2mod6 0mod4 10mod12
+SYS 0mod3 1mod2 2mod6 0mod4 10mod24 6mod8
+SYS 0mod3 1mod2 2mod6 4mod8 10mod12 16mod24
+SYS 0mod3 1mod2 2mod6 4mod12 2mod8 22mod24
+SYS 0mod3 1mod2 2mod6 4mod12 10mod24 6mod8
+SYS 0mod3 1mod2 2mod6 4mod24 10mod12 0mod8
+SYS 0mod3 1mod2 2mod8 0mod4 2mod12 22mod24
+SYS 0mod3 1mod2 2mod8 0mod4 14mod24 4mod6
+SYS 0mod3 1mod2 2mod8 0mod4 14mod24 10mod12
+SYS 0mod3 1mod2 2mod8 4mod6 8mod12 14mod24
+SYS 0mod3 1mod2 2mod12 0mod4 4mod6
+SYS 0mod3 1mod2 2mod12 0mod4 10mod24 6mod8
+SYS 0mod3 1mod2 2mod12 4mod6 0mod8 20mod24
+SYS 0mod3 1mod2 2mod12 4mod6 8mod24 4mod8
+SYS 0mod3 1mod2 2mod24 0mod4 4mod6 6mod8
+SYS 0mod3 1mod2 2mod24 0mod4 10mod12 6mod8
+SYS 0mod3 1mod2 2mod24 4mod6 8mod12 6mod8
+SYS 0mod4 1mod2 2mod3 0mod6 2mod8 22mod24
+SYS 0mod4 1mod2 2mod3 0mod6 10mod12
+SYS 0mod4 1mod2 2mod3 0mod6 10mod24 6mod8
+SYS 0mod4 1mod2 2mod3 6mod8 4mod6 18mod24
+SYS 0mod4 1mod2 2mod3 6mod8 10mod12 18mod24
+SYS 0mod4 1mod2 2mod3 6mod8 10mod24 6mod12
+SYS 0mod4 1mod2 2mod3 6mod12 4mod6
+SYS 0mod4 1mod2 2mod3 6mod12 2mod8 22mod24
+SYS 0mod4 1mod2 2mod3 6mod24 4mod6 2mod8
+SYS 0mod4 1mod2 2mod3 6mod24 2mod8 10mod12
+SYS 0mod4 1mod2 2mod6 6mod8 1mod3 18mod24
+SYS 0mod4 1mod2 2mod6 6mod8 10mod12 18mod24
+SYS 0mod4 1mod2 2mod6 6mod8 10mod24 6mod12
+SYS 0mod4 1mod2 2mod6 6mod12 1mod3
+SYS 0mod4 1mod2 2mod6 6mod12 2mod8 22mod24
+SYS 0mod4 1mod2 2mod6 6mod24 1mod3 2mod8
+SYS 0mod4 1mod2 2mod6 6mod24 2mod8 10mod12
+SYS 0mod4 1mod2 2mod8 0mod6 2mod12 22mod24
+SYS 0mod4 1mod2 2mod8 0mod6 14mod24 1mod3
+SYS 0mod4 1mod2 2mod8 0mod6 14mod24 10mod12
+SYS 0mod4 1mod2 2mod8 6mod12 14mod24 1mod3
+SYS 0mod4 1mod2 2mod8 6mod12 14mod24 4mod6
+SYS 0mod4 1mod2 2mod8 6mod24 2mod12 1mod3
+SYS 0mod4 1mod2 2mod8 6mod24 2mod12 4mod6
+SYS 0mod4 1mod2 2mod12 0mod6 1mod3
+SYS 0mod4 1mod2 2mod12 0mod6 10mod24 6mod8
+SYS 0mod4 1mod2 2mod12 6mod8 1mod3 18mod24
+SYS 0mod4 1mod2 2mod12 6mod8 4mod6 18mod24
+SYS 0mod4 1mod2 2mod24 0mod6 1mod3 6mod8
+SYS 0mod4 1mod2 2mod24 0mod6 10mod12 6mod8
+SYS 0mod4 1mod2 2mod24 6mod8 1mod3 6mod12
+SYS 0mod4 1mod2 2mod24 6mod8 4mod6 6mod12
+SYS 0mod6 1mod2 2mod3 4mod8 2mod4 16mod24
+SYS 0mod6 1mod2 2mod3 4mod8 10mod12 16mod24
+SYS 0mod6 1mod2 2mod3 4mod12 2mod4
+SYS 0mod6 1mod2 2mod3 4mod12 2mod8 22mod24
+SYS 0mod6 1mod2 2mod3 4mod12 10mod24 6mod8
+SYS 0mod6 1mod2 2mod3 4mod24 2mod4 0mod8
+SYS 0mod6 1mod2 2mod3 4mod24 10mod12 0mod8
+SYS 0mod6 1mod2 2mod4 1mod3 0mod8 20mod24
+SYS 0mod6 1mod2 2mod4 1mod3 8mod12
+SYS 0mod6 1mod2 2mod4 1mod3 8mod24 4mod8
+SYS 0mod6 1mod2 2mod4 4mod8 8mod12 16mod24
+SYS 0mod6 1mod2 2mod4 4mod8 8mod24 4mod12
+SYS 0mod6 1mod2 2mod4 4mod12 0mod8 20mod24
+SYS 0mod6 1mod2 2mod4 4mod24 0mod8 8mod12
+SYS 0mod6 1mod2 2mod8 1mod3 8mod12 14mod24
+SYS 0mod6 1mod2 2mod12 1mod3 0mod8 20mod24
+SYS 0mod6 1mod2 2mod12 1mod3 8mod24 4mod8
+SYS 0mod6 1mod2 2mod24 1mod3 8mod12 6mod8
+SYS 0mod8 1mod2 2mod3 4mod6 2mod4 12mod24
+SYS 0mod8 1mod2 2mod3 4mod6 6mod12 12mod24
+SYS 0mod8 1mod2 2mod3 4mod12 2mod4 12mod24
+SYS 0mod8 1mod2 2mod3 4mod24 2mod4 0mod12
+SYS 0mod8 1mod2 2mod4 1mod3 0mod12 20mod24
+SYS 0mod8 1mod2 2mod4 1mod3 12mod24 2mod6
+SYS 0mod8 1mod2 2mod4 1mod3 12mod24 8mod12
+SYS 0mod8 1mod2 2mod4 4mod6 0mod12 20mod24
+SYS 0mod8 1mod2 2mod4 4mod6 12mod24 8mod12
+SYS 0mod8 1mod2 2mod4 4mod12 12mod24 2mod6
+SYS 0mod8 1mod2 2mod4 4mod24 0mod12 2mod6
+SYS 0mod8 1mod2 2mod6 1mod3 6mod12 12mod24
+SYS 0mod12 1mod2 2mod3 4mod6 2mod4
+SYS 0mod12 1mod2 2mod3 4mod6 6mod8 18mod24
+SYS 0mod12 1mod2 2mod3 4mod6 6mod24 2mod8
+SYS 0mod12 1mod2 2mod3 4mod8 2mod4 16mod24
+SYS 0mod12 1mod2 2mod4 1mod3 2mod6
+SYS 0mod12 1mod2 2mod4 1mod3 8mod24 4mod8
+SYS 0mod12 1mod2 2mod4 4mod6 8mod24 4mod8
+SYS 0mod12 1mod2 2mod4 4mod8 2mod6 16mod24
+SYS 0mod12 1mod2 2mod6 1mod3 6mod8 18mod24
+SYS 0mod12 1mod2 2mod6 1mod3 6mod24 2mod8
+SYS 0mod24 1mod2 2mod3 4mod6 2mod4 4mod8
+SYS 0mod24 1mod2 2mod3 4mod6 6mod12 4mod8
+SYS 0mod24 1mod2 2mod3 4mod8 2mod4 4mod12
+SYS 0mod24 1mod2 2mod4 1mod3 2mod6 4mod8
+SYS 0mod24 1mod2 2mod4 1mod3 8mod12 4mod8
+SYS 0mod24 1mod2 2mod4 4mod6 8mod12 4mod8
+SYS 0mod24 1mod2 2mod4 4mod8 2mod6 4mod12
+SYS 0mod24 1mod2 2mod6 1mod3 6mod12 4mod8

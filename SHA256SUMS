@@ -1,0 +1,11 @@
+e39de8285fe489ce4850f8e638ca0a21741800dca668b21f11e0af6caa4d33ed  ./ADVERSARIAL.md
+43b9f19e852da19d87371d1f462c075a4da596e6b95f0bb12e0d3fb4f6d795cb  ./README.md
+ddf1ac10652cdbaebf5c1f6eb726beddb32a6a86d01d43cd558c690a4537e866  ./SUBMISSION.md
+e13ded5f7afdc0a1d8c4217446cbb93a477dd853626b6e3eee4dbb490f154353  ./code/count_F_direct.cpp
+20b7e960c6ff2d60dfcc07f2bb425915413d3d8d448df0a6fd5661f877ed2343  ./code/count_F_smooth.cpp
+56463e0997a6447d40f96cd7349a4fa61e54a64433332d8fedaa381b93d2b03e  ./code/verify.py
+29a3dce877fb61af8a525e587e1c1d3628c32afd0ffbb7525fdd834fca64f62a  ./data/results.txt
+58aa7d4232644c0a99a47c27a537a828c53cf5b0b91965dbdc1aa7c0766c8061  ./data/systems24.txt
+ee9d64a98eebde939ffa513460f3f2248e40bdddbd60b2c848f960ce3c3a2602  ./logs/clean_copy.log
+a4fe0be5c8c2a4ecda635d289f4272eb2e50f8309a0fb99809e726616314a58d  ./logs/direct.log
+ee9d64a98eebde939ffa513460f3f2248e40bdddbd60b2c848f960ce3c3a2602  ./logs/verify.log
