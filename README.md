@@ -61,3 +61,13 @@ claims (Martins VERIFIED Nov 2026 and the Dec-2026 constant claim
 declared above; no exact F(x) table located) found no published exact
 values F(12)=24 / F(24)=216. Negative searches are not a priority
 proof; Martins' tables may contain equivalent data.
+
+## Reviewer note (2026-12-27)
+Reviewer verdict VERIFIED (2026-12-27): the reviewer reports that the
+values above do not in fact depend on Martins' preprint, via a short
+classical argument (in the review) that for x<=24 every modulus in a
+minimal distinct covering system divides 24, after which brute force
+over the divisors of 24 gives the same counts. That argument is the
+reviewer's and is not reproduced or independently verified in this
+package; the dependence declared above remains the basis of the
+enumeration as packaged.
